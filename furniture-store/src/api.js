@@ -1,4 +1,4 @@
-const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const BASE_URL = import.meta.env.VITE_API_URL || "";
 
 // ==============================
 // Helpers
@@ -74,7 +74,7 @@ export const productsAPI = {
     const res = await fetch(`${BASE_URL}/api/products`, {
       method: "POST",
       headers: { Authorization: `Bearer ${getToken()}` },
-      body: formData, // FormData for file uploads
+      body: formData,
     });
     return handleResponse(res);
   },
